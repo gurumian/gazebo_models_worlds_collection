@@ -43,12 +43,7 @@
               <size>0.060 0.060 0.060</size>
             </box>
           </geometry>
-          <material>
-            <script>
-              <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Blue</name>
-            </script>
-          </material>
+          <material><ambient>0 0 1 1</ambient><diffuse>0 0 1 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
         </visual>
         <velocity_decay>
           <linear>0.000000</linear>

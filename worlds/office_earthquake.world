@@ -71,12 +71,7 @@
               <size>100 100</size>
             </plane>
           </geometry>
-          <material>
-            <script>
-              <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Grey</name>
-            </script>
-          </material>
+          <material><ambient>0.3 0.3 0.3 1</ambient><diffuse>0.7 0.7 0.7 1</diffuse><specular>0.01 0.01 0.01 1</specular></material>
         </visual>
         <velocity_decay>
           <linear>0</linear>
@@ -9830,12 +9825,7 @@
               <size>0.9 0.01 1.2</size>
             </box>
           </geometry>
-          <material>
-            <script>
-              <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
-            </script>
-          </material>
+          <material><ambient>0.5 0.5 0.5 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.2 0.2 0.2 1</specular></material>
         </visual>
         <collision name='left_side'>
           <pose frame=''>0.45 -0.195 0.6 0 -0 0</pose>
@@ -9865,12 +9855,7 @@
               <size>0.02 0.4 1.2</size>
             </box>
           </geometry>
-          <material>
-            <script>
-              <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
-            </script>
-          </material>
+          <material><ambient>0.5 0.5 0.5 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.2 0.2 0.2 1</specular></material>
         </visual>
         <collision name='right_side'>
           <pose frame=''>-0.45 -0.195 0.6 0 -0 0</pose>
@@ -9900,12 +9885,7 @@
               <size>0.02 0.4 1.2</size>
             </box>
           </geometry>
-          <material>
-            <script>
-              <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
-            </script>
-          </material>
+          <material><ambient>0.5 0.5 0.5 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.2 0.2 0.2 1</specular></material>
         </visual>
         <collision name='bottom'>
           <pose frame=''>0 -0.195 0.03 0 -0 0</pose>
@@ -9935,12 +9915,7 @@
               <size>0.88 0.4 0.06</size>
             </box>
           </geometry>
-          <material>
-            <script>
-              <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
-            </script>
-          </material>
+          <material><ambient>0.5 0.5 0.5 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.2 0.2 0.2 1</specular></material>
         </visual>
         <collision name='top'>
           <pose frame=''>0 -0.195 1.19 0 -0 0</pose>
@@ -9970,12 +9945,7 @@
               <size>0.88 0.4 0.02</size>
             </box>
           </geometry>
-          <material>
-            <script>
-              <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
-            </script>
-          </material>
+          <material><ambient>0.5 0.5 0.5 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.2 0.2 0.2 1</specular></material>
         </visual>
         <collision name='low_shelf'>
           <pose frame=''>0 -0.195 0.43 0 -0 0</pose>
@@ -10005,12 +9975,7 @@
               <size>0.88 0.4 0.02</size>
             </box>
           </geometry>
-          <material>
-            <script>
-              <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
-            </script>
-          </material>
+          <material><ambient>0.5 0.5 0.5 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.2 0.2 0.2 1</specular></material>
         </visual>
         <collision name='high_shelf'>
           <pose frame=''>0 -0.195 0.8 0 -0 0</pose>
@@ -10040,12 +10005,7 @@
               <size>0.88 0.4 0.02</size>
             </box>
           </geometry>
-          <material>
-            <script>
-              <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
-            </script>
-          </material>
+          <material><ambient>0.5 0.5 0.5 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.2 0.2 0.2 1</specular></material>
         </visual>
         <self_collide>0</self_collide>
         <kinematic>0</kinematic>

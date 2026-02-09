@@ -40,12 +40,7 @@
               <size>5 0.2 1.0</size>
             </box>
           </geometry>
-          <material>
-            <script>
-              <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
-            </script>
-          </material>
+          <material><ambient>0.5 0.5 0.5 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.2 0.2 0.2 1</specular></material>
         </visual>
       </link>
     </model>
@@ -66,12 +61,7 @@
               <size>5 0.2 1.0</size>
             </box>
           </geometry>
-          <material>
-            <script>
-              <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
-            </script>
-          </material>
+          <material><ambient>0.5 0.5 0.5 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.2 0.2 0.2 1</specular></material>
         </visual>
       </link>
     </model>

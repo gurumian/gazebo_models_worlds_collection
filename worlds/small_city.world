@@ -110,12 +110,7 @@
       <point>-15 49.2 0.01</point>
 
 
-      <material>
-        <script>
-          <uri>file://media/materials/scripts/gazebo.material</uri>
-          <name>Gazebo/Residential</name>
-        </script>
-      </material>
+      <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.8 0.8 0.8 1</diffuse><specular>0.01 0.01 0.01 1</specular></material>
 
 
     </road>
@@ -127,12 +122,7 @@
       <point>45 49.2 0.01</point>
 
 
-      <material>
-        <script>
-          <uri>file://media/materials/scripts/gazebo.material</uri>
-          <name>Gazebo/Residential</name>
-        </script>
-      </material>
+      <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.8 0.8 0.8 1</diffuse><specular>0.01 0.01 0.01 1</specular></material>
 
 
     </road>
@@ -144,12 +134,7 @@
       <point>110 49.2 0.01</point>
 
 
-      <material>
-        <script>
-          <uri>file://media/materials/scripts/gazebo.material</uri>
-          <name>Gazebo/Residential</name>
-        </script>
-      </material>
+      <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.8 0.8 0.8 1</diffuse><specular>0.01 0.01 0.01 1</specular></material>
 
 
     </road>
@@ -183,12 +168,7 @@
       <point>116.3 0 0.015</point>
 
 
-      <material>
-        <script>
-          <uri>file://media/materials/scripts/gazebo.material</uri>
-          <name>Gazebo/Residential</name>
-        </script>
-      </material>
+      <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.8 0.8 0.8 1</diffuse><specular>0.01 0.01 0.01 1</specular></material>
 
 
     </road>
@@ -3297,12 +3277,7 @@
       <point>-73 -47.96 0.01</point>
       <point>-73 2.9600000000000004 0.01</point>
 
-      <material>
-        <script>
-          <uri>file://media/materials/scripts/gazebo.material</uri>
-          <name>Gazebo/Residential</name>
-        </script>
-      </material>
+      <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.8 0.8 0.8 1</diffuse><specular>0.01 0.01 0.01 1</specular></material>
     </road>
 
     <!-- Stop lights -->
